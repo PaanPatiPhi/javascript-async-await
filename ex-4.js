@@ -13,3 +13,9 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+
+async function getProfile(){
+  const profile = await getJohnProfile();
+  console.log(profile);
+}
+getProfile()
