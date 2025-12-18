@@ -34,14 +34,11 @@ let getJohnOrders = () => {
 
 // Start coding here
 
+function displayProfile(data){
+  console.log(data)
+}
+
 getJohnProfile()
-.then ((profile)=>{
-  console.log(profile)
-  return getJohnOrders();
-})
-.then((order) => {
-  console.log(order)
-})
-.catch((error) =>{
-  console.log(error)
-})
+.then (displayProfile)
+.then(getJohnOrders)
+.then(displayProfile)

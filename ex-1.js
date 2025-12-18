@@ -15,10 +15,13 @@ let getJohnProfile = () => {
 };
 // Start coding here
 
-getJohnProfile()
-.then ((profile)=>{
-  console.log(profile)
-})
-.catch((error) =>{
+function displayProfile(data){
+  console.log(data)
+}
+
+function displayError(error){
   console.log(error)
-})
+}
+
+getJohnProfile()
+.then(displayProfile);
